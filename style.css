@@ -1,0 +1,14 @@
+    body{
+        background-color: rgb(189, 216, 226);
+        margin: 50px;
+    }
+    a{
+        font-size: 200%;
+    }
+    p{
+        font-size: 200%;
+    }
+    h1{
+        font-size: 300%;
+        text-align: center;
+    }
